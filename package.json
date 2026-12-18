@@ -1,0 +1,15 @@
+{
+  "name": "llm-parameters-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@12.2.3",
+  "engines": { "node": "24.21.0" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/parameters/demo.js",
+    "test": "node dist/parameters/checks.js"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}
